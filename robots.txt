@@ -19,4 +19,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://agosmarketing.com/sitemap.xml
+Sitemap: https://www.agosmarketing.com/sitemap.xml

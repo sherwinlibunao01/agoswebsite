@@ -1,34 +1,47 @@
 # Agos Marketing
 
-> Lead Automation for Service-Based Businesses. Getting leads is only the beginning. Agos builds the system that manages what happens next.
+> Websites, web apps and lead automation for businesses that run on leads. Getting leads is only the beginning. Agos builds the system that manages what happens next.
 
-Agos Marketing builds the Client Acquisition System: Lead Management + Automated Follow-Up for service-based businesses (Chiropractic, Physical therapy, Home services, HVAC & plumbing, Contractors, Med spas, Coaches, Real estate). The journey it covers: Capture, Organize, Follow Up, Book, Convert, Recover, Retain.
+Agos Marketing designs and builds websites, web apps and Client Acquisition Systems (lead management + automated follow-up) for businesses that run on leads and bookings: chiropractic and dental clinics, med spas and wellness, home services and trades, coaches and consultants, keynote speakers, real estate, agencies and professional services. The journey it covers: Capture, Organize, Follow Up, Book, Convert, Recover, Retain.
+
+## Services
+- Websites & Web Apps: inquiry paths, booking flows, client portals and custom tools, connected to CRM and follow-up from day one.
+- Social Media Management: content planned and posted, comments and DMs answered in the same inbox, reviews shared as social proof.
+- AI Voice Receptionist: answers calls 24/7, books and reschedules, escalates to a human.
 
 ## Core automations
 - Missed-Call Text-Back: Every unanswered call gets an instant text before the caller dials the next business.
 - Appointment Reminder System: Multi-touch reminders that get read, cutting down empty chairs.
 - Abandoned Booking Recovery: Follows up on a booking that was started but never finished.
 - No-Show Recovery & Rebooking: An empty slot automatically triggers outreach to get it rebooked.
-- Two-Way Texting Inbox: Every call, text and form reply lands in one thread your front desk can answer.
+- Two-Way Texting Inbox: Every call, text and form reply lands in one thread your team can answer.
 - Lead Nurture Follow-Up Sequence: Keeps a new inquiry warm with a multi-step sequence until they book.
 - Dormant Customer Reactivation: Wakes up customers you haven't seen in 6-12 months.
 - New Customer Welcome Sequence: Preps a newly booked customer with what to expect before their first visit.
 - Review Request Automation: Asks for a review at the moment a customer is most likely to leave one.
 
+## Case studies (client names withheld, honest status)
+- [Craft rum field sales portal](https://www.agosmarketing.com/case-studies/craft-rum-field-sales/): A field sales portal and CRM automation for a craft rum brand's trade reps. Status: in build, rollout.
+- [Keynote speaker booking path](https://www.agosmarketing.com/case-studies/keynote-speaker-booking/): A homepage inquiry path and a source-checked outreach shortlist (34 researched prospects, 12 ranked) for a keynote speaker. Status: pilot proposed.
+- [Chiropractic patient follow-up](https://www.agosmarketing.com/case-studies/chiropractic-follow-up/): Seven workflows for a multi-office chiropractic practice: 21-day nurture, reminders, no-show rescue, payment reminder and a reply handover. Status: built, in review.
+
 ## Key pages
-- [Home](https://agosmarketing.com/): What Agos does, what's included, who it's for, FAQ
-- [Free Lead Leak Audit](https://audit.agosmarketing.com/): 7-question audit with score, letter grades and a PDF report
+- [Home](https://www.agosmarketing.com/): What Agos does, what's included, who it's for, FAQ
+- [Case studies](https://www.agosmarketing.com/case-studies/): Real builds with screens and status
+- [Free Lead Leak Audit](https://audit.agosmarketing.com/): 7-question audit for any business that runs on leads, with a score, letter grades and a PDF report
 - [Book a call](https://booking.agosmarketing.com/): Free 20-minute strategy call
+- [Privacy Policy](https://www.agosmarketing.com/privacy/) · [Terms & Conditions](https://www.agosmarketing.com/terms/)
 
 ## FAQ
-- What exactly is a Client Acquisition System? It's the structured process that connects lead capture, CRM organization, automated follow-up, booking, conversion, recovery and reactivation into one system, so every lead gets a next action instead of falling through the cracks. That's what Agos builds for service-based businesses.
-- Do we have to change our booking software? No. The system sits alongside whatever you already use for appointments. It handles the messaging layer, not your customer records.
-- Will people know it's automated? It reads like your front desk, because we write it in your voice and it replies in a real conversation thread. Anything it can't handle gets handed to a human.
-- How much work is this for my team? Setup is on us. We build and configure it. Day to day, your team answers replies that come in, the same as any other message.
-- Are we locked in? Month to month, no long-term contract. If you leave, the flows we built for your business stay with your account.
-- How new is Agos? New. We're taking on a small number of founding clients at founder-level pricing and attention, and we'd rather say that plainly than dress up someone else's results as ours.
+- What exactly is a Client Acquisition System? It's the structured process that connects lead capture, CRM organization, automated follow-up, booking, conversion, recovery and reactivation into one system, so every lead gets a next action instead of falling through the cracks.
+- Do you build websites and web apps too? Yes. Websites, inquiry and booking paths, client portals and custom web apps, connected to the same follow-up system.
+- Do we have to change our booking software? No. The system sits alongside whatever you already use for appointments.
+- Will people know it's automated? It reads like your front desk, because we write it in your voice. Anything it can't handle gets handed to a human.
+- Are we locked in? Month to month, no long-term contract.
+- How new is Agos? New. We're taking on a small number of founding clients at founder-level pricing and attention.
 
 ## Contact
 - Email: hello@agosmarketing.com
 - LinkedIn: https://www.linkedin.com/company/agosmarketing/
 - Facebook: https://www.facebook.com/agosmarketing
+- Instagram: https://www.instagram.com/agosmarketing/
