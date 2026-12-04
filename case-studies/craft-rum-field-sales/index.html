@@ -331,11 +331,11 @@ a:hover{color:#F2EBFF;}
 
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props="{&quot;heroScreenshot&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;},&quot;email&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;ghl@theexpandedcollective.com&quot;,&quot;tsType&quot;:&quot;string&quot;}}">
+<script type="text/x-dc" data-dc-script data-props="{&quot;heroScreenshot&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;},&quot;email&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;hello@agosmarketing.com&quot;,&quot;tsType&quot;:&quot;string&quot;}}">
 class Component extends DCLogic {
   state = { copied: false };
   copyEmail = () => {
-    const e = this.props.email ?? "ghl@theexpandedcollective.com";
+    const e = this.props.email ?? "hello@agosmarketing.com";
     try { navigator.clipboard.writeText(e); } catch (x) {}
     this.setState({ copied: true });
     clearTimeout(this._t);
@@ -358,7 +358,7 @@ class Component extends DCLogic {
     const next = { tag: "NEXT", mark: "", bg: "#FBF7F2", dotBg: "transparent", dotColor: "#7E3BED", dotBorder: "2px dashed #7E3BED" };
     return {
       heroShot, noHeroShot: !heroShot,
-      email: this.props.email ?? "ghl@theexpandedcollective.com",
+      email: this.props.email ?? "hello@agosmarketing.com",
       copyEmail: this.copyEmail,
       copyLabel: this.state.copied ? "Copied" : "Copy",
       targets: [
